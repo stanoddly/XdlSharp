@@ -43,8 +43,8 @@ public static unsafe partial class Xdl
 {
     public const int SDL_MIXER_MAJOR_VERSION = 3;
     public const int SDL_MIXER_MINOR_VERSION = 2;
-    public const int SDL_MIXER_MICRO_VERSION = 4;
-    public const int SDL_MIXER_VERSION = 3002004;
+    public const int SDL_MIXER_MICRO_VERSION = 6;
+    public const int SDL_MIXER_VERSION = 3002006;
     public static ReadOnlySpan<byte> MIX_PROP_MIXER_DEVICE_NUMBER => "SDL_mixer.mixer.device"u8;
     public static ReadOnlySpan<byte> MIX_PROP_AUDIO_LOAD_IOSTREAM_POINTER => "SDL_mixer.audio.load.iostream"u8;
     public static ReadOnlySpan<byte> MIX_PROP_AUDIO_LOAD_CLOSEIO_BOOLEAN => "SDL_mixer.audio.load.closeio"u8;

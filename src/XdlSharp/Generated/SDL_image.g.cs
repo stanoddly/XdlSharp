@@ -35,8 +35,8 @@ public static unsafe partial class Xdl
 {
     public const int SDL_IMAGE_MAJOR_VERSION = 3;
     public const int SDL_IMAGE_MINOR_VERSION = 4;
-    public const int SDL_IMAGE_MICRO_VERSION = 8;
-    public const int SDL_IMAGE_VERSION = 3004008;
+    public const int SDL_IMAGE_MICRO_VERSION = 10;
+    public const int SDL_IMAGE_VERSION = 3004010;
     public static ReadOnlySpan<byte> IMG_PROP_ANIMATION_ENCODER_CREATE_FILENAME_STRING => "SDL_image.animation_encoder.create.filename"u8;
     public static ReadOnlySpan<byte> IMG_PROP_ANIMATION_ENCODER_CREATE_IOSTREAM_POINTER => "SDL_image.animation_encoder.create.iostream"u8;
     public static ReadOnlySpan<byte> IMG_PROP_ANIMATION_ENCODER_CREATE_IOSTREAM_AUTOCLOSE_BOOLEAN => "SDL_image.animation_encoder.create.iostream.autoclose"u8;

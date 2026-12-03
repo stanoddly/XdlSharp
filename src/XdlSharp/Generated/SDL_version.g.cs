@@ -10,8 +10,8 @@ public static unsafe partial class Xdl
 {
     public const int SDL_MAJOR_VERSION = 3;
     public const int SDL_MINOR_VERSION = 4;
-    public const int SDL_MICRO_VERSION = 20;
-    public const int SDL_VERSION = 3004020;
+    public const int SDL_MICRO_VERSION = 22;
+    public const int SDL_VERSION = 3004022;
 
     [DllImport("XDL3", CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
     public static extern int SDL_GetVersion();
