@@ -1,6 +1,6 @@
 # XdlSharp
 
-Low-level C# bindings for [XDL](https://github.com/stanoddly/XDL), the altered SDL 3.4.20 that builds as `XDL3`, and for SDL_image, SDL_ttf and SDL_mixer built against it as `XDL3_image`, `XDL3_ttf` and `XDL3_mixer`. They are meant for libraries such as Pixely, so they mirror the C API: the same names and parameters, no exceptions and no checks. The exception is `Pointer<T>`: `Value` and `ThrowIfNull` throw `InvalidOperationException` for a null pointer. No runtime has to stop a null dereference in unsafe code, and on wasm address 0 is readable memory.
+Low-level C# bindings for [XDL](https://github.com/stanoddly/XDL), the altered SDL 3.4.22 that builds as `XDL3`, and for SDL_image, SDL_ttf and SDL_mixer built against it as `XDL3_image`, `XDL3_ttf` and `XDL3_mixer`. They are meant for libraries such as Pixely, so they mirror the C API: the same names and parameters, no exceptions and no checks. The exception is `Pointer<T>`: `Value` and `ThrowIfNull` throw `InvalidOperationException` for a null pointer. No runtime has to stop a null dereference in unsafe code, and on wasm address 0 is readable memory.
 
 ```csharp
 using XdlSharp;
