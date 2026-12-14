@@ -32,6 +32,15 @@ public static unsafe partial class Xdl
         }
     }
 
+    [MethodImpl(MethodImplOptions.AggressiveInlining)]
+    public static bool XDL_GetStringCapBandWrapped(Pointer<TTF_Font> font, ReadOnlySpan<byte> text, nuint length, int wrap_width, Pointer<int> top, Pointer<int> bottom)
+    {
+        fixed (byte* __text = &MemoryMarshal.GetReference(text))
+        {
+            return Raw.XDL_GetStringCapBandWrapped(font, __text, length, wrap_width, top, bottom) != 0;
+        }
+    }
+
     private static unsafe partial class Raw
     {
         [DllImport("XDL3_ttf", CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
@@ -40,5 +49,7 @@ public static unsafe partial class Xdl
         public static extern byte XDL_SetFontFeatures(TTF_Font* font, byte* features);
         [DllImport("XDL3_ttf", CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
         public static extern byte XDL_SetFontVariations(TTF_Font* font, byte* variations);
+        [DllImport("XDL3_ttf", CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
+        public static extern byte XDL_GetStringCapBandWrapped(TTF_Font* font, byte* text, nuint length, int wrap_width, int* top, int* bottom);
     }
 }
